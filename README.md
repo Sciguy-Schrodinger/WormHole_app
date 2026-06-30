@@ -28,9 +28,9 @@ Explore the curvature of spacetime around a massive object with interactive came
 
 Install Raylib:
 
-```bash
+bash
 # Ubuntu / Debian
-sudo apt install libraylib-dev'''
+sudo apt install libraylib-dev
 
 # Or build from source
 git clone https://github.com/raysan5/raylib.git
